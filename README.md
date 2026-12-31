@@ -122,6 +122,23 @@ and unequal sample sets can invalidate a comparison. Predictions are
 normalized to sum to one but are **not calibrated confidence estimates**. An optional checkpoint stores the trained model and scaler locally for later examination; only load joblib files you created yourself.
 The output is research-only; it is not a validated emergency decision tool.
 
+## Expand the training set without changing validation
+
+After the original 32-pair experiment, run:
+
+```bash
+python -m bright_lab.expand --target 20 --dry-run
+python -m bright_lab.expand --target 20
+python -m bright_lab.train --epochs 30 --modality both --output runs/expanded-both.json
+```
+
+This retains your original 24 training pairs and adds only natural-disaster
+training pairs, up to 60 total (20 per event), preserving the same eight
+validation pairs. The study is a controlled data-size comparison on this
+small validation set, not independent final-test performance. Keep the
+previous run's metrics to compare. Do not reuse the validation set as a
+final unbiased test after tuning decisions.
+
 ## See what the model is doing
 
 After running the small combined imagery experiment with

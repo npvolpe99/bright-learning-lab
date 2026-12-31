@@ -8,3 +8,5 @@ runs/
 *.tif
 *.tiff
 *.joblib
+
+.deps/

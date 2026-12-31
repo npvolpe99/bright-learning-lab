@@ -1,0 +1,2129 @@
+{
+  "both": {
+    "metadata": {
+      "dataset": "BRIGHT natural disaster subset",
+      "train_event_tiles": {
+        "haiti-earthquake": 8,
+        "hawaii-wildfire": 8,
+        "morocco-earthquake": 8
+      },
+      "validation_event_tiles": {
+        "libya-flood": 8
+      },
+      "missing_train_images": {
+        "haiti-earthquake": 53,
+        "hawaii-wildfire": 48,
+        "morocco-earthquake": 190
+      },
+      "missing_validation_images": {
+        "libya-flood": 90
+      },
+      "modality": "both",
+      "limit_per_event": null
+    },
+    "seed": 42,
+    "epochs": 30,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.2583622518913749,
+        "train": {
+          "mean_absolute_error": 0.43495825390030873,
+          "per_class_mae": [
+            0.6372571075654407,
+            0.16363426513159943,
+            0.503983389003886
+          ],
+          "dominant_class_accuracy": 0.25
+        },
+        "validation": {
+          "mean_absolute_error": 0.46544987281790323,
+          "per_class_mae": [
+            0.4533250952032831,
+            0.4140868071832082,
+            0.5289377160672183
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 2,
+        "loss": 0.2007586497741742,
+        "train": {
+          "mean_absolute_error": 0.3851485404601534,
+          "per_class_mae": [
+            0.5640884874180513,
+            0.13898609888313976,
+            0.45237103507926935
+          ],
+          "dominant_class_accuracy": 0.3333333333333333
+        },
+        "validation": {
+          "mean_absolute_error": 0.4825551065898293,
+          "per_class_mae": [
+            0.4695635695799748,
+            0.41620891512301644,
+            0.5618928350664967
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 3,
+        "loss": 0.15767004514879165,
+        "train": {
+          "mean_absolute_error": 0.32557977655221026,
+          "per_class_mae": [
+            0.47791312980890366,
+            0.10878968854669357,
+            0.3900365113010335
+          ],
+          "dominant_class_accuracy": 0.5416666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.4999875223689754,
+          "per_class_mae": [
+            0.48743348767138783,
+            0.4186859532701709,
+            0.5938431261653675
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 4,
+        "loss": 0.12330880932274786,
+        "train": {
+          "mean_absolute_error": 0.28136615016597083,
+          "per_class_mae": [
+            0.4141838382255352,
+            0.08155132697101887,
+            0.3483632853013585
+          ],
+          "dominant_class_accuracy": 0.6666666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.5162252201271542,
+          "per_class_mae": [
+            0.5045217447222721,
+            0.4210177701539478,
+            0.6231361455052427
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 5,
+        "loss": 0.09664607104201105,
+        "train": {
+          "mean_absolute_error": 0.2473656904529516,
+          "per_class_mae": [
+            0.36453790333277886,
+            0.06691268503011043,
+            0.3106464829959656
+          ],
+          "dominant_class_accuracy": 0.7083333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.5290918188330674,
+          "per_class_mae": [
+            0.5193739040558842,
+            0.4231673190603168,
+            0.6447342333830015
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 6,
+        "loss": 0.07683973180607709,
+        "train": {
+          "mean_absolute_error": 0.20956927664277483,
+          "per_class_mae": [
+            0.30759388176589914,
+            0.05261123093409773,
+            0.26850271722832764
+          ],
+          "dominant_class_accuracy": 0.7083333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.537243473337007,
+          "per_class_mae": [
+            0.5314232991450918,
+            0.42495492272355767,
+            0.6553521981423716
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 7,
+        "loss": 0.06181603521717378,
+        "train": {
+          "mean_absolute_error": 0.17447982231915254,
+          "per_class_mae": [
+            0.25294983953529154,
+            0.042981100833556087,
+            0.22750852658860998
+          ],
+          "dominant_class_accuracy": 0.75
+        },
+        "validation": {
+          "mean_absolute_error": 0.5383570547968327,
+          "per_class_mae": [
+            0.5389612449324999,
+            0.4264473387811315,
+            0.649662580676867
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 8,
+        "loss": 0.05055427512009856,
+        "train": {
+          "mean_absolute_error": 0.1473252308833741,
+          "per_class_mae": [
+            0.21180527291896634,
+            0.034497194793154086,
+            0.19567322493800196
+          ],
+          "dominant_class_accuracy": 0.8333333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.5360998580676574,
+          "per_class_mae": [
+            0.546884317792321,
+            0.42919254299535753,
+            0.6322227134152933
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 9,
+        "loss": 0.04254296893874798,
+        "train": {
+          "mean_absolute_error": 0.1258347006327623,
+          "per_class_mae": [
+            0.17973627055255018,
+            0.028927811583788546,
+            0.16884001976194818
+          ],
+          "dominant_class_accuracy": 0.875
+        },
+        "validation": {
+          "mean_absolute_error": 0.5312401478656269,
+          "per_class_mae": [
+            0.5544643273068504,
+            0.43135151500283625,
+            0.6079046012871945
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 10,
+        "loss": 0.03703055808064179,
+        "train": {
+          "mean_absolute_error": 0.1106322607413757,
+          "per_class_mae": [
+            0.15729346341840816,
+            0.02724317104353315,
+            0.14736014776218578
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.5215284499193046,
+          "per_class_mae": [
+            0.5559299105086382,
+            0.4322146575065063,
+            0.5764407817427695
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 11,
+        "loss": 0.033163786880829285,
+        "train": {
+          "mean_absolute_error": 0.1006563151657191,
+          "per_class_mae": [
+            0.14275656771594417,
+            0.02810951821793042,
+            0.1311028595632827
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.5101451874699413,
+          "per_class_mae": [
+            0.555408098999798,
+            0.43250372351537175,
+            0.5425237398946542
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 12,
+        "loss": 0.030173061010078616,
+        "train": {
+          "mean_absolute_error": 0.093002385437489,
+          "per_class_mae": [
+            0.1320095308518688,
+            0.02928150643976732,
+            0.11771611902083084
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.4986357329039763,
+          "per_class_mae": [
+            0.5536743117211458,
+            0.43265684825454764,
+            0.5095760387362352
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 13,
+        "loss": 0.027537467338212416,
+        "train": {
+          "mean_absolute_error": 0.08657211031801795,
+          "per_class_mae": [
+            0.12329180718962689,
+            0.030101315069396534,
+            0.10632320869503042
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.48642864056325613,
+          "per_class_mae": [
+            0.5507583446000515,
+            0.4320465095333923,
+            0.4764810675563247
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 14,
+        "loss": 0.025091102883307504,
+        "train": {
+          "mean_absolute_error": 0.08249153717397673,
+          "per_class_mae": [
+            0.11625730456952084,
+            0.031278016597986964,
+            0.09993929035442235
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.47602143897833993,
+          "per_class_mae": [
+            0.548321324807815,
+            0.4321895531031884,
+            0.4475534390240164
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 15,
+        "loss": 0.02271014685084638,
+        "train": {
+          "mean_absolute_error": 0.0801139094720693,
+          "per_class_mae": [
+            0.1116679181657116,
+            0.033782825819278925,
+            0.09489098443121739
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.4671388984547578,
+          "per_class_mae": [
+            0.545883168929519,
+            0.4319088704934846,
+            0.42362465594126997
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 16,
+        "loss": 0.020486923543130454,
+        "train": {
+          "mean_absolute_error": 0.0792175230821619,
+          "per_class_mae": [
+            0.11000661844182906,
+            0.03642457111807609,
+            0.09122137968658056
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.458706763479404,
+          "per_class_mae": [
+            0.5421126574400743,
+            0.4313111696326878,
+            0.4026964633654499
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 17,
+        "loss": 0.01840376960808684,
+        "train": {
+          "mean_absolute_error": 0.07812952128865695,
+          "per_class_mae": [
+            0.10853621807355181,
+            0.03815865734376315,
+            0.08769368844865584
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.4513674717887737,
+          "per_class_mae": [
+            0.5387100785060945,
+            0.4305451630337668,
+            0.38484717382645967
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 18,
+        "loss": 0.0163795107649337,
+        "train": {
+          "mean_absolute_error": 0.0764826318587594,
+          "per_class_mae": [
+            0.10658525920934948,
+            0.03843348398217262,
+            0.08442915238475612
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.44629923665655175,
+          "per_class_mae": [
+            0.5368429126449548,
+            0.42966378754198525,
+            0.3723910097827154
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 19,
+        "loss": 0.01447251704436362,
+        "train": {
+          "mean_absolute_error": 0.0757857363996078,
+          "per_class_mae": [
+            0.10634405956587269,
+            0.03934384106676011,
+            0.08166930856619058
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.4437143118532935,
+          "per_class_mae": [
+            0.5365178422601529,
+            0.42872710104967326,
+            0.3658979922500542
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 20,
+        "loss": 0.012714584472137304,
+        "train": {
+          "mean_absolute_error": 0.07607658470013517,
+          "per_class_mae": [
+            0.10808088083489216,
+            0.040006666050004476,
+            0.08014220721550887
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.4427238353146972,
+          "per_class_mae": [
+            0.5371176636271107,
+            0.42775675761903553,
+            0.3632970846979456
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 21,
+        "loss": 0.011099470299975545,
+        "train": {
+          "mean_absolute_error": 0.0757809084337508,
+          "per_class_mae": [
+            0.1087363907031068,
+            0.04037600194418402,
+            0.07823033265396155
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.44304754764170645,
+          "per_class_mae": [
+            0.5386133274067452,
+            0.4267706858804975,
+            0.3637586296378767
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 22,
+        "loss": 0.009791813721563656,
+        "train": {
+          "mean_absolute_error": 0.07474294897777424,
+          "per_class_mae": [
+            0.10828523356820756,
+            0.04062490788842054,
+            0.07531870547669464
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.44431920032089883,
+          "per_class_mae": [
+            0.5404680889433127,
+            0.4257845534663847,
+            0.36670495855299884
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 23,
+        "loss": 0.008824010557993554,
+        "train": {
+          "mean_absolute_error": 0.07320001976366275,
+          "per_class_mae": [
+            0.10655045727195932,
+            0.039603555085262185,
+            0.0734460469337667
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.4458715848877568,
+          "per_class_mae": [
+            0.5419416256401618,
+            0.4247275954963268,
+            0.37094553352678167
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 24,
+        "loss": 0.00815626255034256,
+        "train": {
+          "mean_absolute_error": 0.07145776812749198,
+          "per_class_mae": [
+            0.10434098552817923,
+            0.03761252292199974,
+            0.07241979593229693
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.447995112403961,
+          "per_class_mae": [
+            0.5439096339650871,
+            0.4234569001010049,
+            0.37661880314579116
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 25,
+        "loss": 0.007673879619005369,
+        "train": {
+          "mean_absolute_error": 0.06987290344007736,
+          "per_class_mae": [
+            0.10225330520016163,
+            0.03601837411351655,
+            0.07134703100655392
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.45073571465839163,
+          "per_class_mae": [
+            0.5458717378249915,
+            0.42224625097683977,
+            0.38408915517334347
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 26,
+        "loss": 0.0072962484779707576,
+        "train": {
+          "mean_absolute_error": 0.06906664279995016,
+          "per_class_mae": [
+            0.10125026052168229,
+            0.036262382242788375,
+            0.0696872856353798
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.45369996360790266,
+          "per_class_mae": [
+            0.5473295026286196,
+            0.42112986816254394,
+            0.3926405200325445
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 27,
+        "loss": 0.006970310654499367,
+        "train": {
+          "mean_absolute_error": 0.06798499698036345,
+          "per_class_mae": [
+            0.09956387337217582,
+            0.03581665872124614,
+            0.06857445884766841
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.4569356157340347,
+          "per_class_mae": [
+            0.5485371455219146,
+            0.4201413897829465,
+            0.40212831189724296
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 28,
+        "loss": 0.006681678816552144,
+        "train": {
+          "mean_absolute_error": 0.06684357679709321,
+          "per_class_mae": [
+            0.0975847589206643,
+            0.03435615679582003,
+            0.06858981467479529
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.46033342050526244,
+          "per_class_mae": [
+            0.5495951521660988,
+            0.41931322646131436,
+            0.4120918828883742
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 29,
+        "loss": 0.0063725611708421665,
+        "train": {
+          "mean_absolute_error": 0.0661087261893969,
+          "per_class_mae": [
+            0.09644734953576245,
+            0.033143129759409334,
+            0.06873569927301892
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.4632587723175397,
+          "per_class_mae": [
+            0.5495755648783359,
+            0.4186694411701867,
+            0.42153131090409635
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 30,
+        "loss": 0.006049091557691277,
+        "train": {
+          "mean_absolute_error": 0.06547450334660951,
+          "per_class_mae": [
+            0.09409766861993252,
+            0.03354508796925854,
+            0.06878075345063749
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.4657256808699233,
+          "per_class_mae": [
+            0.5491193367868995,
+            0.4182223918018285,
+            0.4298353140210417
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      }
+    ],
+    "mean_baseline": {
+      "mean_absolute_error": 0.3719468715328296,
+      "per_class_mae": [
+        0.47534228067014955,
+        0.4353106769350564,
+        0.20518765699328304
+      ],
+      "dominant_class_accuracy": 0.5
+    },
+    "final_validation": {
+      "mean_absolute_error": 0.4657256808699233,
+      "per_class_mae": [
+        0.5491193367868995,
+        0.4182223918018285,
+        0.4298353140210417
+      ],
+      "dominant_class_accuracy": 0.125
+    },
+    "compute": {
+      "elapsed_seconds": 6.77,
+      "peak_rss_kb": 191140
+    }
+  },
+  "optical": {
+    "metadata": {
+      "dataset": "BRIGHT natural disaster subset",
+      "train_event_tiles": {
+        "haiti-earthquake": 8,
+        "hawaii-wildfire": 8,
+        "morocco-earthquake": 8
+      },
+      "validation_event_tiles": {
+        "libya-flood": 8
+      },
+      "missing_train_images": {
+        "haiti-earthquake": 53,
+        "hawaii-wildfire": 48,
+        "morocco-earthquake": 190
+      },
+      "missing_validation_images": {
+        "libya-flood": 90
+      },
+      "modality": "optical",
+      "limit_per_event": null
+    },
+    "seed": 42,
+    "epochs": 30,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.2672696799672349,
+        "train": {
+          "mean_absolute_error": 0.4260415407834237,
+          "per_class_mae": [
+            0.5968604862967254,
+            0.4869132044280408,
+            0.19435093162550532
+          ],
+          "dominant_class_accuracy": 0.375
+        },
+        "validation": {
+          "mean_absolute_error": 0.42562184209988185,
+          "per_class_mae": [
+            0.43959664413898525,
+            0.3833332623035832,
+            0.4539356198570771
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 2,
+        "loss": 0.21278725201301155,
+        "train": {
+          "mean_absolute_error": 0.3877388616252852,
+          "per_class_mae": [
+            0.5552326296839184,
+            0.41397970456794186,
+            0.19400425062399532
+          ],
+          "dominant_class_accuracy": 0.375
+        },
+        "validation": {
+          "mean_absolute_error": 0.4233490624102038,
+          "per_class_mae": [
+            0.43032150249913836,
+            0.3529443355909133,
+            0.4867813491405596
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 3,
+        "loss": 0.16889006391387748,
+        "train": {
+          "mean_absolute_error": 0.35619965404978005,
+          "per_class_mae": [
+            0.5164785470897586,
+            0.3554751622968011,
+            0.19664525276278044
+          ],
+          "dominant_class_accuracy": 0.4166666666666667
+        },
+        "validation": {
+          "mean_absolute_error": 0.4271257467295843,
+          "per_class_mae": [
+            0.42866270838443754,
+            0.3337686983334135,
+            0.5189458334709021
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 4,
+        "loss": 0.1341944508196786,
+        "train": {
+          "mean_absolute_error": 0.32749591479626594,
+          "per_class_mae": [
+            0.47678602936224596,
+            0.30610174866609335,
+            0.19959996636045838
+          ],
+          "dominant_class_accuracy": 0.5833333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.4406954815876734,
+          "per_class_mae": [
+            0.44380312362428775,
+            0.3366714436428794,
+            0.5416118774958532
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 5,
+        "loss": 0.10667411245836506,
+        "train": {
+          "mean_absolute_error": 0.3005021658517964,
+          "per_class_mae": [
+            0.4378170841738438,
+            0.2643323298483034,
+            0.1993570835332418
+          ],
+          "dominant_class_accuracy": 0.625
+        },
+        "validation": {
+          "mean_absolute_error": 0.45355533584623114,
+          "per_class_mae": [
+            0.45791800583835096,
+            0.34471519678842666,
+            0.5580328049119156
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 6,
+        "loss": 0.08462913426451572,
+        "train": {
+          "mean_absolute_error": 0.274677501509223,
+          "per_class_mae": [
+            0.39851391916388484,
+            0.22809093276554268,
+            0.19742765259824138
+          ],
+          "dominant_class_accuracy": 0.75
+        },
+        "validation": {
+          "mean_absolute_error": 0.46521836579958115,
+          "per_class_mae": [
+            0.4685206574326217,
+            0.3554111308606985,
+            0.5717233091054231
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 7,
+        "loss": 0.0672255696686193,
+        "train": {
+          "mean_absolute_error": 0.249373024958218,
+          "per_class_mae": [
+            0.35930570504325043,
+            0.19588369075658785,
+            0.19292967907481576
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.4772307748071272,
+          "per_class_mae": [
+            0.47762660646008065,
+            0.36818570771732456,
+            0.5858800102439763
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 8,
+        "loss": 0.053404444770919,
+        "train": {
+          "mean_absolute_error": 0.22494442353841076,
+          "per_class_mae": [
+            0.32101785192177196,
+            0.16730843113338723,
+            0.18650698756007308
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.49070037441461595,
+          "per_class_mae": [
+            0.4869554246709309,
+            0.3831668795042997,
+            0.6019788190686174
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 9,
+        "loss": 0.042766022401109764,
+        "train": {
+          "mean_absolute_error": 0.2032856388063443,
+          "per_class_mae": [
+            0.28797017987226686,
+            0.142314508647008,
+            0.1795722278997579
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.505165330756861,
+          "per_class_mae": [
+            0.5011235917105032,
+            0.39945841720174124,
+            0.6149139833583387
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 10,
+        "loss": 0.03485772381242618,
+        "train": {
+          "mean_absolute_error": 0.1843971441990765,
+          "per_class_mae": [
+            0.2603458176297249,
+            0.11998712052823853,
+            0.17285849443926593
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.5203576050822226,
+          "per_class_mae": [
+            0.5183836326064468,
+            0.4177759006590358,
+            0.6249132819811853
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 11,
+        "loss": 0.029356334677427112,
+        "train": {
+          "mean_absolute_error": 0.1664525972678469,
+          "per_class_mae": [
+            0.23481422243835645,
+            0.0979675326871922,
+            0.16657603667799212
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.5303810314523713,
+          "per_class_mae": [
+            0.5331212538016662,
+            0.43020152433243714,
+            0.6278203162230106
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 12,
+        "loss": 0.02544714366773465,
+        "train": {
+          "mean_absolute_error": 0.1517808908249475,
+          "per_class_mae": [
+            0.21392342313227763,
+            0.07927026151498982,
+            0.16214898782757498
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.5337697961006693,
+          "per_class_mae": [
+            0.5440081421327067,
+            0.4341348532089953,
+            0.6231663929603061
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 13,
+        "loss": 0.022839395746204045,
+        "train": {
+          "mean_absolute_error": 0.13789439764627337,
+          "per_class_mae": [
+            0.1940525038150658,
+            0.06141261899158439,
+            0.15821807013216985
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.5330157869713213,
+          "per_class_mae": [
+            0.5522330934806944,
+            0.4336512656747366,
+            0.6131630017585329
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 14,
+        "loss": 0.020910349763191307,
+        "train": {
+          "mean_absolute_error": 0.12523957536532165,
+          "per_class_mae": [
+            0.17458961898429173,
+            0.047213740475580475,
+            0.15391536663609282
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.5305337571652683,
+          "per_class_mae": [
+            0.5575636909670109,
+            0.43115424990404,
+            0.6028833306247542
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 15,
+        "loss": 0.01949309691481871,
+        "train": {
+          "mean_absolute_error": 0.11475344047200603,
+          "per_class_mae": [
+            0.1594714650892262,
+            0.036131612867791145,
+            0.14865724345900075
+          ],
+          "dominant_class_accuracy": 0.9166666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.5274854337645251,
+          "per_class_mae": [
+            0.5610936282139262,
+            0.42964670840570884,
+            0.5917159646739399
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 16,
+        "loss": 0.018517789320526386,
+        "train": {
+          "mean_absolute_error": 0.10714074703789837,
+          "per_class_mae": [
+            0.14886619776308666,
+            0.028438614039895893,
+            0.14411742931071256
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.5230071105229156,
+          "per_class_mae": [
+            0.5625089704013291,
+            0.43016247703704524,
+            0.5763498841303725
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 17,
+        "loss": 0.017662913993186386,
+        "train": {
+          "mean_absolute_error": 0.10103413250853163,
+          "per_class_mae": [
+            0.13946963521137626,
+            0.023531009892242185,
+            0.1401017524219765
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.5181674689877478,
+          "per_class_mae": [
+            0.5626789558051273,
+            0.43236591983982847,
+            0.5594575313182876
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 18,
+        "loss": 0.01694990612896637,
+        "train": {
+          "mean_absolute_error": 0.09518390961964601,
+          "per_class_mae": [
+            0.13159161435226607,
+            0.018047551182666786,
+            0.13591256332400517
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.5132962486554322,
+          "per_class_mae": [
+            0.5622042749386618,
+            0.43588734165452264,
+            0.5417971293731121
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 19,
+        "loss": 0.01630678928093336,
+        "train": {
+          "mean_absolute_error": 0.09036604840904754,
+          "per_class_mae": [
+            0.12654060906603865,
+            0.013272161233269684,
+            0.13128537492783424
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.5074509669361709,
+          "per_class_mae": [
+            0.5619618133063522,
+            0.43709416767790105,
+            0.5232969198242593
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 20,
+        "loss": 0.015697676349649674,
+        "train": {
+          "mean_absolute_error": 0.08648976411538994,
+          "per_class_mae": [
+            0.12273541827746169,
+            0.011241023603599446,
+            0.12549285046510866
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.5024501270408671,
+          "per_class_mae": [
+            0.5628209073512727,
+            0.43709416767790105,
+            0.5074353060934275
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 21,
+        "loss": 0.01521563632450848,
+        "train": {
+          "mean_absolute_error": 0.08294379788493311,
+          "per_class_mae": [
+            0.11928676416639733,
+            0.009589125125046309,
+            0.11995550436335566
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.49827627068014024,
+          "per_class_mae": [
+            0.5623856723326236,
+            0.43709416767790105,
+            0.4953489720298961
+          ],
+          "dominant_class_accuracy": 0.0
+        }
+      },
+      {
+        "epoch": 22,
+        "loss": 0.01481105769698072,
+        "train": {
+          "mean_absolute_error": 0.07924220945891376,
+          "per_class_mae": [
+            0.11467413115146445,
+            0.00845941238106584,
+            0.114593084844211
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.49423098318400394,
+          "per_class_mae": [
+            0.5604679211475658,
+            0.43709416767790105,
+            0.4851308607265451
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 23,
+        "loss": 0.014252494923901798,
+        "train": {
+          "mean_absolute_error": 0.07599158085088237,
+          "per_class_mae": [
+            0.11043717267823076,
+            0.008097756641399612,
+            0.10943981323301667
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.4905062629461581,
+          "per_class_mae": [
+            0.5582951033261299,
+            0.43709416767790105,
+            0.47612951783444357
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 24,
+        "loss": 0.013693003036350668,
+        "train": {
+          "mean_absolute_error": 0.0726711357921062,
+          "per_class_mae": [
+            0.10585848800060654,
+            0.008057472457312408,
+            0.10409744691839963
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.48762519061114196,
+          "per_class_mae": [
+            0.5561927149819587,
+            0.43709416767790105,
+            0.46958868917356633
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 25,
+        "loss": 0.013068304613920485,
+        "train": {
+          "mean_absolute_error": 0.06925468435897028,
+          "per_class_mae": [
+            0.10116163045807834,
+            0.00798755965903344,
+            0.09861486295979909
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.4855034192187497,
+          "per_class_mae": [
+            0.5585187493037975,
+            0.43709416767790105,
+            0.46089734067455024
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 26,
+        "loss": 0.012448626158422375,
+        "train": {
+          "mean_absolute_error": 0.06690430631816288,
+          "per_class_mae": [
+            0.09757094851530473,
+            0.008514079494140408,
+            0.0946278909450435
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.48392283137944875,
+          "per_class_mae": [
+            0.5648246922170178,
+            0.43709416767790105,
+            0.4498496342434273
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 27,
+        "loss": 0.011953816048427187,
+        "train": {
+          "mean_absolute_error": 0.06472086218919942,
+          "per_class_mae": [
+            0.09302133148876356,
+            0.010182001094838055,
+            0.09095925398399664
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.48025682518001706,
+          "per_class_mae": [
+            0.5670463161618289,
+            0.43709416767790105,
+            0.4366299917003212
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 28,
+        "loss": 0.01153396059476689,
+        "train": {
+          "mean_absolute_error": 0.0624378291103092,
+          "per_class_mae": [
+            0.08814635675116377,
+            0.011799167378812302,
+            0.08736796320095158
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.4771038786960757,
+          "per_class_mae": [
+            0.5709272568270769,
+            0.43709416767790105,
+            0.42329021158324887
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 29,
+        "loss": 0.011188554754556915,
+        "train": {
+          "mean_absolute_error": 0.060511770885652925,
+          "per_class_mae": [
+            0.08401274661907272,
+            0.013171987271639056,
+            0.08435057876624702
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.4770973656478197,
+          "per_class_mae": [
+            0.576855042632008,
+            0.43709416767790105,
+            0.4173428866335499
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      },
+      {
+        "epoch": 30,
+        "loss": 0.010894142171806379,
+        "train": {
+          "mean_absolute_error": 0.058862773779939474,
+          "per_class_mae": [
+            0.08080976819262704,
+            0.013977051411106991,
+            0.08180150173608437
+          ],
+          "dominant_class_accuracy": 0.9583333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.477860249847625,
+          "per_class_mae": [
+            0.581981884332444,
+            0.43709416767790105,
+            0.41450469753252966
+          ],
+          "dominant_class_accuracy": 0.125
+        }
+      }
+    ],
+    "mean_baseline": {
+      "mean_absolute_error": 0.3719468715328296,
+      "per_class_mae": [
+        0.47534228067014955,
+        0.4353106769350564,
+        0.20518765699328304
+      ],
+      "dominant_class_accuracy": 0.5
+    },
+    "final_validation": {
+      "mean_absolute_error": 0.477860249847625,
+      "per_class_mae": [
+        0.581981884332444,
+        0.43709416767790105,
+        0.41450469753252966
+      ],
+      "dominant_class_accuracy": 0.125
+    },
+    "compute": {
+      "elapsed_seconds": 6.51,
+      "peak_rss_kb": 191088
+    }
+  },
+  "sar": {
+    "metadata": {
+      "dataset": "BRIGHT natural disaster subset",
+      "train_event_tiles": {
+        "haiti-earthquake": 8,
+        "hawaii-wildfire": 8,
+        "morocco-earthquake": 8
+      },
+      "validation_event_tiles": {
+        "libya-flood": 8
+      },
+      "missing_train_images": {
+        "haiti-earthquake": 53,
+        "hawaii-wildfire": 48,
+        "morocco-earthquake": 190
+      },
+      "missing_validation_images": {
+        "libya-flood": 90
+      },
+      "modality": "sar",
+      "limit_per_event": null
+    },
+    "seed": 42,
+    "epochs": 30,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.23705343419040548,
+        "train": {
+          "mean_absolute_error": 0.47965728014604064,
+          "per_class_mae": [
+            0.6596373769639453,
+            0.49512723977898054,
+            0.2842072236951961
+          ],
+          "dominant_class_accuracy": 0.20833333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.4553246267552036,
+          "per_class_mae": [
+            0.5000675553954242,
+            0.42416780358984013,
+            0.4417385212803463
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 2,
+        "loss": 0.20503122123007075,
+        "train": {
+          "mean_absolute_error": 0.46574913556787834,
+          "per_class_mae": [
+            0.6356249608373438,
+            0.48738920525981916,
+            0.27423324060647225
+          ],
+          "dominant_class_accuracy": 0.20833333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.44650802908231285,
+          "per_class_mae": [
+            0.49724572600909533,
+            0.4127893665659387,
+            0.42948899467190443
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 3,
+        "loss": 0.1777201173879903,
+        "train": {
+          "mean_absolute_error": 0.45372097354325075,
+          "per_class_mae": [
+            0.6143085541766541,
+            0.48333164585432953,
+            0.26352272059876863
+          ],
+          "dominant_class_accuracy": 0.20833333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.42789290185105827,
+          "per_class_mae": [
+            0.4812586913570972,
+            0.39142419944289697,
+            0.4109958147531807
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 4,
+        "loss": 0.15512906807142995,
+        "train": {
+          "mean_absolute_error": 0.4417184373737485,
+          "per_class_mae": [
+            0.5949226943823918,
+            0.47495419890125984,
+            0.25527841883759383
+          ],
+          "dominant_class_accuracy": 0.20833333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.41103906149133085,
+          "per_class_mae": [
+            0.4672649540552533,
+            0.3819420555152066,
+            0.3839101749035328
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 5,
+        "loss": 0.1366054256180005,
+        "train": {
+          "mean_absolute_error": 0.42711772058254976,
+          "per_class_mae": [
+            0.5706508405991203,
+            0.46169607539894747,
+            0.24900624574958144
+          ],
+          "dominant_class_accuracy": 0.375
+        },
+        "validation": {
+          "mean_absolute_error": 0.39228453709237515,
+          "per_class_mae": [
+            0.4569841503969936,
+            0.3729721097097605,
+            0.3468973511703714
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 6,
+        "loss": 0.12206517428561992,
+        "train": {
+          "mean_absolute_error": 0.4057534326990137,
+          "per_class_mae": [
+            0.5336248186311227,
+            0.4413137056339367,
+            0.2423217738319818
+          ],
+          "dominant_class_accuracy": 0.4583333333333333
+        },
+        "validation": {
+          "mean_absolute_error": 0.3661314864857356,
+          "per_class_mae": [
+            0.4400018915466676,
+            0.35465370115043615,
+            0.3037388667601033
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 7,
+        "loss": 0.1106281948429159,
+        "train": {
+          "mean_absolute_error": 0.3803211972381745,
+          "per_class_mae": [
+            0.4903118325455495,
+            0.4143744267135392,
+            0.2362773324554348
+          ],
+          "dominant_class_accuracy": 0.4166666666666667
+        },
+        "validation": {
+          "mean_absolute_error": 0.3403492922914768,
+          "per_class_mae": [
+            0.4323304051334754,
+            0.3283493452257796,
+            0.2603681265151754
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 8,
+        "loss": 0.10142965485995718,
+        "train": {
+          "mean_absolute_error": 0.3444720523951641,
+          "per_class_mae": [
+            0.43824629649935926,
+            0.35995311587276496,
+            0.2352167448133681
+          ],
+          "dominant_class_accuracy": 0.5
+        },
+        "validation": {
+          "mean_absolute_error": 0.33410150923142634,
+          "per_class_mae": [
+            0.43737045903960525,
+            0.3332972971146151,
+            0.2316367715400586
+          ],
+          "dominant_class_accuracy": 0.25
+        }
+      },
+      {
+        "epoch": 9,
+        "loss": 0.09383019693815313,
+        "train": {
+          "mean_absolute_error": 0.3232446654054784,
+          "per_class_mae": [
+            0.4139932427506767,
+            0.3173876003945543,
+            0.23835315307120422
+          ],
+          "dominant_class_accuracy": 0.5416666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.3318710212036743,
+          "per_class_mae": [
+            0.44257456361428255,
+            0.3387918524641439,
+            0.2142466475325966
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 10,
+        "loss": 0.08776454775090825,
+        "train": {
+          "mean_absolute_error": 0.3042086825590526,
+          "per_class_mae": [
+            0.392605158504685,
+            0.27826810420089626,
+            0.2417527849715765
+          ],
+          "dominant_class_accuracy": 0.5833333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.33099641401506696,
+          "per_class_mae": [
+            0.4474908685847625,
+            0.3436264512055579,
+            0.2018719222548805
+          ],
+          "dominant_class_accuracy": 0.625
+        }
+      },
+      {
+        "epoch": 11,
+        "loss": 0.08170021959660848,
+        "train": {
+          "mean_absolute_error": 0.2858274111868739,
+          "per_class_mae": [
+            0.3720491229739953,
+            0.24304652098088309,
+            0.2423865896057432
+          ],
+          "dominant_class_accuracy": 0.6666666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.33121420315161826,
+          "per_class_mae": [
+            0.45160262028718096,
+            0.3475684026360335,
+            0.19447158653164037
+          ],
+          "dominant_class_accuracy": 0.625
+        }
+      },
+      {
+        "epoch": 12,
+        "loss": 0.07580822215527115,
+        "train": {
+          "mean_absolute_error": 0.2682022616675467,
+          "per_class_mae": [
+            0.35206235109168277,
+            0.21043878052995427,
+            0.2421056533810029
+          ],
+          "dominant_class_accuracy": 0.75
+        },
+        "validation": {
+          "mean_absolute_error": 0.3326400537612714,
+          "per_class_mae": [
+            0.45552914662358207,
+            0.350670309542514,
+            0.19172070511771824
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 13,
+        "loss": 0.06989821944764031,
+        "train": {
+          "mean_absolute_error": 0.2514012982637299,
+          "per_class_mae": [
+            0.33269700335038377,
+            0.18097191149736083,
+            0.2405349799434451
+          ],
+          "dominant_class_accuracy": 0.7916666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.3347888094920018,
+          "per_class_mae": [
+            0.4591547465938628,
+            0.3534436626328057,
+            0.1917680192493369
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 14,
+        "loss": 0.0642293839027944,
+        "train": {
+          "mean_absolute_error": 0.2365242335793257,
+          "per_class_mae": [
+            0.3157092317844892,
+            0.1543780841317668,
+            0.2394853848217212
+          ],
+          "dominant_class_accuracy": 0.7916666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.33771047529303666,
+          "per_class_mae": [
+            0.4630532324414304,
+            0.3562913313969917,
+            0.19378686204068804
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 15,
+        "loss": 0.05894685831053011,
+        "train": {
+          "mean_absolute_error": 0.2224304802644918,
+          "per_class_mae": [
+            0.29865650086789064,
+            0.13231232499111692,
+            0.23632261493446793
+          ],
+          "dominant_class_accuracy": 0.7916666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.34058626247393525,
+          "per_class_mae": [
+            0.46640874204492944,
+            0.3582933564567719,
+            0.19705668892010436
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 16,
+        "loss": 0.0541964173290555,
+        "train": {
+          "mean_absolute_error": 0.20974431219927242,
+          "per_class_mae": [
+            0.28265309599272875,
+            0.11461578064573041,
+            0.2319640599593581
+          ],
+          "dominant_class_accuracy": 0.7916666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.34439874351720956,
+          "per_class_mae": [
+            0.47096562085399046,
+            0.36135269390501895,
+            0.20087791579261907
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 17,
+        "loss": 0.05009847549243432,
+        "train": {
+          "mean_absolute_error": 0.198749378625935,
+          "per_class_mae": [
+            0.26943643503687736,
+            0.1004649692258675,
+            0.2263467316150601
+          ],
+          "dominant_class_accuracy": 0.7916666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.350640496280689,
+          "per_class_mae": [
+            0.47618854421264006,
+            0.365178673963793,
+            0.21055427066563367
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 18,
+        "loss": 0.04676978487182345,
+        "train": {
+          "mean_absolute_error": 0.18862444441061457,
+          "per_class_mae": [
+            0.2569400163357843,
+            0.088804643678632,
+            0.22012867321742746
+          ],
+          "dominant_class_accuracy": 0.7916666666666666
+        },
+        "validation": {
+          "mean_absolute_error": 0.3552391362423342,
+          "per_class_mae": [
+            0.47867346281981604,
+            0.36951399137690827,
+            0.21752995453027835
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 19,
+        "loss": 0.04414550273140824,
+        "train": {
+          "mean_absolute_error": 0.17912265734609523,
+          "per_class_mae": [
+            0.24475141466095285,
+            0.07929155368722922,
+            0.21332500369010374
+          ],
+          "dominant_class_accuracy": 0.8333333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.35809837237359016,
+          "per_class_mae": [
+            0.4790911417785721,
+            0.3723212293584043,
+            0.22288274598379407
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 20,
+        "loss": 0.04213322073061678,
+        "train": {
+          "mean_absolute_error": 0.17116840756415425,
+          "per_class_mae": [
+            0.23544208284943047,
+            0.07229282897831593,
+            0.2057703108647164
+          ],
+          "dominant_class_accuracy": 0.8333333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.3603960142964362,
+          "per_class_mae": [
+            0.4791669985810233,
+            0.37432679279178827,
+            0.22769425151649705
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 21,
+        "loss": 0.040593682317709004,
+        "train": {
+          "mean_absolute_error": 0.16436927081789646,
+          "per_class_mae": [
+            0.22740858746202883,
+            0.06681551518970881,
+            0.19888370980195172
+          ],
+          "dominant_class_accuracy": 0.8333333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.3627978414467856,
+          "per_class_mae": [
+            0.47882142494417995,
+            0.3756848154517922,
+            0.2338872839443846
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 22,
+        "loss": 0.03936534929685134,
+        "train": {
+          "mean_absolute_error": 0.15753254577085007,
+          "per_class_mae": [
+            0.21838926833438685,
+            0.06174510202237914,
+            0.1924632669557842
+          ],
+          "dominant_class_accuracy": 0.875
+        },
+        "validation": {
+          "mean_absolute_error": 0.3653197027371437,
+          "per_class_mae": [
+            0.4784995323308693,
+            0.37766361083835465,
+            0.23979596504220727
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 23,
+        "loss": 0.03822916665512572,
+        "train": {
+          "mean_absolute_error": 0.15065174384298205,
+          "per_class_mae": [
+            0.20912434321260823,
+            0.05721718579576551,
+            0.18561370252057238
+          ],
+          "dominant_class_accuracy": 0.875
+        },
+        "validation": {
+          "mean_absolute_error": 0.36646140013870515,
+          "per_class_mae": [
+            0.47646091862565626,
+            0.3795466363283385,
+            0.24337664546212068
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 24,
+        "loss": 0.03713534344072634,
+        "train": {
+          "mean_absolute_error": 0.14419377395003186,
+          "per_class_mae": [
+            0.20092448573929075,
+            0.05256454028247667,
+            0.17909229582832817
+          ],
+          "dominant_class_accuracy": 0.875
+        },
+        "validation": {
+          "mean_absolute_error": 0.3670467736190853,
+          "per_class_mae": [
+            0.4751944968816297,
+            0.3811886103529407,
+            0.24475721362268538
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 25,
+        "loss": 0.03606580832210129,
+        "train": {
+          "mean_absolute_error": 0.13770007628252573,
+          "per_class_mae": [
+            0.1926269125610159,
+            0.048412464521057776,
+            0.17206085176550348
+          ],
+          "dominant_class_accuracy": 0.875
+        },
+        "validation": {
+          "mean_absolute_error": 0.36732131265126505,
+          "per_class_mae": [
+            0.47442708549144474,
+            0.38252696781755124,
+            0.2450098846447992
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 26,
+        "loss": 0.03501971276737926,
+        "train": {
+          "mean_absolute_error": 0.132629063837556,
+          "per_class_mae": [
+            0.18701617461422668,
+            0.044633271254502414,
+            0.16623774564393892
+          ],
+          "dominant_class_accuracy": 0.875
+        },
+        "validation": {
+          "mean_absolute_error": 0.3673991359951825,
+          "per_class_mae": [
+            0.47397285857158167,
+            0.3836901320854523,
+            0.2445344173285134
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 27,
+        "loss": 0.034053701771020406,
+        "train": {
+          "mean_absolute_error": 0.12868808548558697,
+          "per_class_mae": [
+            0.18310335350761864,
+            0.04168976689596788,
+            0.16127113605317436
+          ],
+          "dominant_class_accuracy": 0.875
+        },
+        "validation": {
+          "mean_absolute_error": 0.36830349902763365,
+          "per_class_mae": [
+            0.4751881293530654,
+            0.386116260074441,
+            0.24360610765539437
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 28,
+        "loss": 0.03314776445075335,
+        "train": {
+          "mean_absolute_error": 0.12547584609233567,
+          "per_class_mae": [
+            0.1798277747627788,
+            0.03978681169254033,
+            0.1568129518216879
+          ],
+          "dominant_class_accuracy": 0.875
+        },
+        "validation": {
+          "mean_absolute_error": 0.36914115128780783,
+          "per_class_mae": [
+            0.4764440184524049,
+            0.387979227054671,
+            0.24300020835634764
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 29,
+        "loss": 0.03235973752474474,
+        "train": {
+          "mean_absolute_error": 0.12305079622528092,
+          "per_class_mae": [
+            0.17708609999007355,
+            0.03871872685938985,
+            0.15334756182637935
+          ],
+          "dominant_class_accuracy": 0.8333333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.36997400798013186,
+          "per_class_mae": [
+            0.477724998675593,
+            0.38928755953610844,
+            0.24290946572869423
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      },
+      {
+        "epoch": 30,
+        "loss": 0.031604690492939104,
+        "train": {
+          "mean_absolute_error": 0.1214584262934588,
+          "per_class_mae": [
+            0.17542504793840555,
+            0.03860752110451671,
+            0.15034270983745418
+          ],
+          "dominant_class_accuracy": 0.8333333333333334
+        },
+        "validation": {
+          "mean_absolute_error": 0.3707732173881603,
+          "per_class_mae": [
+            0.47886985861861464,
+            0.39011811530396234,
+            0.24333167824190388
+          ],
+          "dominant_class_accuracy": 0.375
+        }
+      }
+    ],
+    "mean_baseline": {
+      "mean_absolute_error": 0.3719468715328296,
+      "per_class_mae": [
+        0.47534228067014955,
+        0.4353106769350564,
+        0.20518765699328304
+      ],
+      "dominant_class_accuracy": 0.5
+    },
+    "final_validation": {
+      "mean_absolute_error": 0.3707732173881603,
+      "per_class_mae": [
+        0.47886985861861464,
+        0.39011811530396234,
+        0.24333167824190388
+      ],
+      "dominant_class_accuracy": 0.375
+    },
+    "compute": {
+      "elapsed_seconds": 6.95,
+      "peak_rss_kb": 187596
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 Five automated tests passed on Python 3.12. The synthetic training loop ran for 30 epochs: validation MAE 0.1553 versus a mean baseline 0.2871. This is **not real imagery performance**.
 
-I independently downloaded the official annotation archive and audited the four historical natural-disaster events selected for this exercise. The script read 736 annotation files. No imagery was downloaded, and full training on real imagery remains untested.
+I independently downloaded the official annotation archive and audited the four historical natural-disaster events selected for this exercise. The script read 736 annotation files. No imagery was downloaded for that initial check. See [Experiment 01](EXPERIMENT_01.md) for the subsequent verified small real-data run.
 
 | Event | Tiles | Empty tiles | Intact | Damaged | Destroyed |
 |---|---:|---:|---:|---:|---:|

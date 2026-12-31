@@ -67,6 +67,23 @@ are retained in the audit but excluded from proportion regression.
 Do not use withheld labels; this is a separate event-disjoint learning
 split, not the official challenge validation protocol.
 
+## Optional: small real-data experiment
+
+If you have the instance label archive but want to avoid downloading 13 GB
+of imagery, install the optional archive reader and fetch the reproducible
+32-tile exercise (8 labeled/nonempty tiles per natural-disaster event):
+
+```bash
+python -m pip install remotezip
+python -m bright_lab.sample --per-event 8 --seed 42
+python -m bright_lab.train --epochs 30 --modality both --output runs/real-small.json
+```
+
+Run in a clean data directory containing the annotations before sampling,
+so the training command uses precisely the selected imagery. If the public
+archive server does not support byte ranges, use the full archive method.
+This tiny sample is a plumbing check, not a credible benchmark.
+
 ## 3. Train and compare
 
 Once the matching imagery is present:
@@ -87,6 +104,10 @@ Compare modalities using identical data; missing-image counts are reported
 and unequal sample sets can invalidate a comparison. Predictions are
 normalized to sum to one but are **not calibrated confidence estimates**. An optional checkpoint stores the trained model and scaler locally for later examination; only load joblib files you created yourself.
 The output is research-only; it is not a validated emergency decision tool.
+
+## Experiment results
+
+[Experiment 01: first real-data run](EXPERIMENT_01.md) records the CPU training comparison and the generalization gap.
 
 ## Learning roadmap
 

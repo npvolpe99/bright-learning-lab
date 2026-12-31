@@ -1,2 +1,113 @@
-# bright-learning-lab
-Hands-on model training with the BRIGHT natural-disaster dataset
+# BRIGHT Learning Lab
+
+A hands-on Python model-training project inspired by the CVPR 2026 BRIGHT
+challenge, for civilian natural-disaster response research. Start with a tiny
+neural network, understand the dataset and measurements, then discuss more
+advanced research directions.
+
+**Important distinction:** BRIGHT's official task is multimodal instance
+segmentation (individual building outlines and damage classes), not LLM
+training. This first experiment is intentionally simpler: it predicts the
+distribution of damage labels across a tile using non-spatial image summaries.
+It does not identify individual buildings or generate maps, and its metrics
+are **not comparable** to the competition's instance-level mAP.
+
+## 1. Run the learning loop in minutes
+
+Python 3.10–3.12 recommended. From this repository:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m bright_lab.train --demo --epochs 30
+python -m unittest discover -s tests
+```
+
+On macOS/Linux use `source .venv/bin/activate` instead.
+The demo uses artificial data, trains on CPU, and verifies the code without
+downloading satellite imagery. It does not measure real disaster performance.
+
+## 2. Obtain the original data
+
+See [BRIGHT dataset card](https://huggingface.co/datasets/Kullervo/BRIGHT)
+and [official challenge](https://chrx97.com/challenge.html). Download
+`pre-event.zip` (~9.9 GB), `post-event.zip` (~3.29 GB) and
+`cvprw26_trainval_instance_labels.zip` (~31 MB) from the dataset's
+[Files tab](https://huggingface.co/datasets/Kullervo/BRIGHT/tree/main).
+Allow extra disk space for extracted images. Keep the source archives and
+data out of Git. Extract only the specified natural-disaster events.
+Keep the original filenames in this layout. The included extractor selects
+the learning subset without unpacking unrelated events or writing path
+names from the archive outside the chosen data directory:
+
+```bash
+python -m bright_lab.extract path/to/cvprw26_trainval_instance_labels.zip
+python -m bright_lab.extract path/to/pre-event.zip path/to/post-event.zip
+```
+
+Expected layout:
+
+```text
+data/BRIGHT/
+  pre-event/                 # *_pre_disaster.tif
+  post-event/                # *_post_disaster.tif
+  target_instance_level/     # *_instance_damage.json
+```
+
+Start with the annotation zip alone to examine sample and class counts:
+
+```bash
+python -m bright_lab.train --audit
+```
+
+The selected learning subset uses Haiti and Morocco earthquakes and Hawaii
+wildfire for training, and Libya flood for validation. Empty annotations
+are retained in the audit but excluded from proportion regression.
+Do not use withheld labels; this is a separate event-disjoint learning
+split, not the official challenge validation protocol.
+
+## 3. Train and compare
+
+Once the matching imagery is present:
+
+```bash
+python -m bright_lab.train --epochs 30 --limit-per-event 10 --output runs/small.json
+python -m bright_lab.train --epochs 50 --output runs/both.json --checkpoint runs/both.joblib
+python -m bright_lab.train --modality optical --epochs 50 --output runs/optical.json
+python -m bright_lab.train --modality sar --epochs 50 --output runs/sar.json
+```
+
+The model learns from five summary statistics per channel (RGB and/or SAR)
+using a small multilayer perceptron. Standardization is fit on the training
+set alone. Each run prints training loss, training and validation mean
+absolute error (MAE), and saves loss curves, final metrics, class-specific
+errors, and a simple mean-label baseline in JSON. Lower MAE is better.
+Compare modalities using identical data; missing-image counts are reported
+and unequal sample sets can invalidate a comparison. Predictions are
+normalized to sum to one but are **not calibrated confidence estimates**. An optional checkpoint stores the trained model and scaler locally for later examination; only load joblib files you created yourself.
+The output is research-only; it is not a validated emergency decision tool.
+
+## Learning roadmap
+
+- Run the demo, inspect the training curve, and change epochs or the random seed.
+- Audit labels. Which category dominates? What would a naive predictor do?
+- Run the small imagery experiment and compare it against the mean baseline.
+- Compare optical-only, SAR-only, and both modalities on matched samples.
+- Study overfitting, domain shift, and what an LLM/VLM would add for communicating
+  human-reviewed disaster summaries.
+
+## Sources and licensing
+
+- [Challenge description](https://chrx97.com/challenge.html).
+- [Official baseline documentation](https://github.com/ChenHongruixuan/BRIGHT/tree/master/cvprw26):
+  the original competition has concluded; it reports Mask R-CNN and segmentation mAP.
+- Chen et al., *Bright: a globally distributed multimodal building damage
+  assessment dataset with very-high-resolution for all-weather disaster response*,
+  Earth System Science Data (2025), [DOI](https://doi.org/10.5194/essd-17-6217-2025).
+- Original data have event-specific imagery and annotation licenses; consult the
+  dataset card, retain attribution, and do not redistribute data here.
+
+This independent educational code contains no original imagery, credentials,
+private data, or contest submissions. Scope: historical civilian natural
+disaster analysis only.

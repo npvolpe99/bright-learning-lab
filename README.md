@@ -14,6 +14,23 @@ are **not comparable** to the competition's instance-level mAP.
 
 ## 1. Run the learning loop in minutes
 
+### Windows quick setup
+
+Download the repository ZIP (Code → Download ZIP) and extract it, or clone
+the repository with Git. Open the extracted project directory and double-click
+`setup-windows.cmd`. Review the script first if you like. It detects Python
+3.12, offers to install missing Python via Microsoft WinGet, creates a local
+virtual environment, installs dependencies, runs the synthetic demo and tests,
+then offers Git and VS Code if they are missing. Optional installers require
+your confirmation. No administrator-level changes are requested by the script,
+although the application installers may prompt, and no large imagery or
+paid compute is used.
+
+If the script asks you to restart the terminal, close it and run it again.
+The exercise is intended for a personal machine, not a managed work device.
+
+### Manual setup
+
 Python 3.10–3.12 recommended. From this repository:
 
 ```powershell

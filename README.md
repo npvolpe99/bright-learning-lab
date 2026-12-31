@@ -122,6 +122,22 @@ and unequal sample sets can invalidate a comparison. Predictions are
 normalized to sum to one but are **not calibrated confidence estimates**. An optional checkpoint stores the trained model and scaler locally for later examination; only load joblib files you created yourself.
 The output is research-only; it is not a validated emergency decision tool.
 
+## See what the model is doing
+
+After running the small combined imagery experiment with
+`--checkpoint runs/real-both.joblib`, install the optional plotting package:
+
+```bash
+python -m pip install matplotlib
+python -m bright_lab.visualize --sample libya-flood_00000034
+```
+
+Open `runs/visual-model.png` to see the original paired imagery (contrast
+stretched for display), actual standardized input features, and predicted
+versus reference proportions on one labeled natural-disaster validation tile.
+This is an educational visualization, not a building-level damage map. Use
+only checkpoints you trained yourself.
+
 ## Experiment results
 
 [Experiment 01: first real-data run](EXPERIMENT_01.md) records the CPU training comparison and the generalization gap.

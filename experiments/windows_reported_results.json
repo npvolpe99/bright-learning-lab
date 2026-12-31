@@ -1,0 +1,55 @@
+{
+  "provenance": "User-reported Windows terminal results, 2026-12-31; epoch 30, seed 42; exact values where reported; not raw local run JSON.",
+  "runs": [
+    {
+      "experiment": 1,
+      "training_pairs": 24,
+      "validation_pairs": 8,
+      "modality": "both",
+      "loss_approx": 0.006,
+      "train_mae": 0.0655,
+      "validation_mae": 0.4657,
+      "baseline_mae_rounded": 0.3719
+    },
+    {
+      "experiment": 1,
+      "training_pairs": 24,
+      "validation_pairs": 8,
+      "modality": "optical",
+      "loss": 0.0109,
+      "train_mae": 0.0589,
+      "validation_mae": 0.4779,
+      "baseline_mae_rounded": 0.3719
+    },
+    {
+      "experiment": 1,
+      "training_pairs": 24,
+      "validation_pairs": 8,
+      "modality": "sar",
+      "loss": 0.0316,
+      "train_mae": 0.1215,
+      "validation_mae": 0.3708,
+      "baseline_mae_rounded": 0.3719
+    },
+    {
+      "experiment": 2,
+      "training_pairs": 60,
+      "validation_pairs": 8,
+      "modality": "both",
+      "loss": 0.0089,
+      "train_mae": 0.0797,
+      "validation_mae": 0.4396,
+      "baseline_mae": 0.363810755926681
+    },
+    {
+      "experiment": 2,
+      "training_pairs": 60,
+      "validation_pairs": 8,
+      "modality": "sar",
+      "loss": 0.0242,
+      "train_mae": 0.1377,
+      "validation_mae": 0.3795,
+      "baseline_mae": 0.363810755926681
+    }
+  ]
+}

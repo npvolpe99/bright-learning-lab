@@ -155,9 +155,26 @@ versus reference proportions on one labeled natural-disaster validation tile.
 This is an educational visualization, not a building-level damage map. Use
 only checkpoints you trained yourself.
 
+## Cross-event validation experiment
+
+After the original sampling or expansion, rotate which of the four historical
+natural disaster events is held out:
+
+```bash
+python -m bright_lab.cross_validate --epochs 30 --modality both --output runs/cv-both.json
+python -m bright_lab.cross_validate --epochs 30 --modality sar --output runs/cv-sar.json
+```
+
+Eight complete labeled pairs per event are sampled with the same seed; every
+fold trains on three events and evaluates the fourth. Outputs include each
+fold's training curves, baseline, and validation metrics. Interpret this as
+exploratory cross-validation, not independent final test performance.
+
 ## Experiment results
 
 [Experiment 01: first real-data run](EXPERIMENT_01.md) records the CPU training comparison and the generalization gap.
+
+[Experiment 02: expansion on Windows](EXPERIMENT_02.md) records Nick's actual reported larger-sample results and compares them against the original run.
 
 ## Learning roadmap
 
